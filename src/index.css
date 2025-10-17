@@ -28,6 +28,7 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  justify-content: center;
 }
 
 h1 {
@@ -67,7 +68,7 @@ button:focus-visible {
   }
 }
 
-.light{
+/*.light{
   background-color: white;
   color: black;
 }
@@ -75,4 +76,4 @@ button:focus-visible {
 .dark{
   background-color: rgb(56, 56, 56);
   color: white;
-}
+}*/

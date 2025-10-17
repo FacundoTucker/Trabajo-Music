@@ -8,6 +8,7 @@ function AppContent() {
     light: {
         backgroundColor: "#ffffff",
         color: "#000000",
+        justifyContent: "center",
     },
     dark: {
         backgroundColor: "#222222",
